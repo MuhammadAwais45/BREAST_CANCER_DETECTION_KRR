@@ -65,8 +65,12 @@ python app.py
 ```
 
 Open your browser and navigate to: **http://localhost:5000**
-
 ---
+
+### IN GITHUB WORKSPACE
+```bash
+sudo apt update && sudo apt install -y python3.12 python3.12-venv && ( [ -d venv ] || python3.12 -m venv venv ) && source venv/bin/activate && python -m pip install --upgrade pip setuptools wheel && pip install Flask==3.0.0 numpy==1.26.4 scikit-learn==1.7.1 && python app.py
+```
 
 ## 💻 Usage
 
