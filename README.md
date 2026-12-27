@@ -20,12 +20,6 @@
 
 This project implements a comprehensive **breast cancer classification system** using **5 different machine learning models** with a beautiful, modern web interface. Built as part of the Knowledge Representation & Reasoning (KRR) lab coursework, it achieves up to **97.37% accuracy** in distinguishing between benign and malignant breast tumors.
 
-**Student Information:**
-- **Name:** M. AWAIS
-- **Roll Number:** F24607019
-- **Class:** AI-24 A
-- **Institution:** FAST-NUCES
-
 ---
 
 ## ✨ Features
@@ -39,19 +33,6 @@ This project implements a comprehensive **breast cancer classification system** 
 - 🚀 **Quick Test**: One-click default value population
 - 🔄 **Interactive**: Animated input fields and notifications
 - 📉 **Model Comparison**: Side-by-side comparison of all models
-
----
-
-## 🖼️ Demo
-
-### Hero Section
-<img src="docs/hero-section.png" alt="Hero Section" width="800"/>
-
-### Input Form
-<img src="docs/input-form.png" alt="Input Form" width="800"/>
-
-### Prediction Results
-<img src="docs/results.png" alt="Results" width="800"/>
 
 ---
 
